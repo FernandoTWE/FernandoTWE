@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 316" role="img" aria-label="Fernando Acevedo, Forward Deployed Engineer. Análisis, arquitectura, desarrollo, despliegue y operación.">
+<style>.p{animation:m 9s cubic-bezier(.45,0,.55,1) infinite}@keyframes m{0%,4%{transform:translateY(0);opacity:0}10%{opacity:1}88%{opacity:1}96%,100%{transform:translateY(136px);opacity:0}}@media(prefers-reduced-motion:reduce){.p{animation:none;opacity:0}}</style>
+<rect width="360" height="316" rx="12" fill="#e6eff5"/><g font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif"><text x="24" y="52" font-size="32" font-weight="700" letter-spacing="-.5" fill="#10273d">Fernando Acevedo</text>
+<text x="25" y="82" font-size="17" fill="#43607a">Forward Deployed Engineer</text><text x="25" y="106" font-size="17" fill="#43607a">Agentes de IA, RAG y LLMOps</text>
+<path d="M34 150V286" stroke="#9db6c8" stroke-width="3"/>
+<circle cx="34" cy="150" r="8" fill="#e6eff5" stroke="#b85c00" stroke-width="3"/><text x="56" y="156" font-size="17" font-weight="600" fill="#10273d">Análisis</text>
+<circle cx="34" cy="184" r="8" fill="#e6eff5" stroke="#b85c00" stroke-width="3"/><text x="56" y="190" font-size="17" font-weight="600" fill="#10273d">Arquitectura</text>
+<circle cx="34" cy="218" r="8" fill="#e6eff5" stroke="#b85c00" stroke-width="3"/><text x="56" y="224" font-size="17" font-weight="600" fill="#10273d">Desarrollo</text>
+<circle cx="34" cy="252" r="8" fill="#e6eff5" stroke="#b85c00" stroke-width="3"/><text x="56" y="258" font-size="17" font-weight="600" fill="#10273d">Despliegue</text>
+<circle cx="34" cy="286" r="8" fill="#e6eff5" stroke="#b85c00" stroke-width="3"/><text x="56" y="292" font-size="17" font-weight="600" fill="#10273d">Operación</text>
+<circle class="p" cx="34" cy="150" r="4.500" fill="#b85c00"/></g></svg>
