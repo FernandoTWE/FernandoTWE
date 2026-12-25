@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-movil-dark.svg"><source media="(max-width: 600px)" srcset="assets/banner-movil-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Fernando Acevedo, Forward Deployed Engineer · Agentes de IA, RAG y LLMOps"></picture>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-movil-dark.svg"><source media="(max-width: 600px)" srcset="assets/banner-movil-light.svg"><img src="assets/banner-light.svg" width="100%" alt="Fernando Acevedo, Forward Deployed Engineer · Agentes de IA, RAG y LLMOps"></picture>
 
 Soluciones de IA y arquitectura cloud para empresas, de extremo a extremo. La base es el análisis funcional: entender el proceso, definir los requisitos y elegir la solución adecuada, lleve o no IA.
 
@@ -12,7 +12,7 @@ Son proyectos corporativos, por lo que su código no es público.
 
 ## Código abierto
 
-<a href="https://github.com/nuvaweb/faro-harness"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/faro-movil-dark.svg"><source media="(max-width: 600px)" srcset="assets/faro-movil-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/faro-dark.svg"><img src="assets/faro-light.svg" width="100%" alt="FARO: gestión de proyectos con agentes para Claude Code"></picture></a>
+<a href="https://github.com/nuvaweb/faro-harness"><picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/faro-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/faro-movil-dark.svg"><source media="(max-width: 600px)" srcset="assets/faro-movil-light.svg"><img src="assets/faro-light.svg" width="100%" alt="FARO: gestión de proyectos con agentes para Claude Code"></picture></a>
 
 Metodología y plugin propios para llevar un proyecto desde los requisitos hasta la entrega, con TDD, gestión de riesgos y compliance. Licencia MIT y sin telemetría.
 
