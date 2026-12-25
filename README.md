@@ -10,11 +10,11 @@ Soluciones de IA y arquitectura cloud para empresas, de extremo a extremo. La ba
 
 Son proyectos corporativos, por lo que su código no es público.
 
-## Arquitectura
+## Enfoque y arquitectura
 
-<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/arquitectura-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/arquitectura-movil-dark.svg"><source media="(max-width: 600px)" srcset="assets/arquitectura-movil-light.svg"><img src="assets/arquitectura-light.svg" width="100%" alt="Arquitectura de una solución con agentes: entradas, agentes y conocimiento, con seguridad, compliance y operación en todo el recorrido"></picture>
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/arquitectura-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/arquitectura-movil-dark.svg"><source media="(max-width: 600px)" srcset="assets/arquitectura-movil-light.svg"><img src="assets/arquitectura-light.svg" width="100%" alt="Solución con agentes: análisis de negocio, entradas, agentes y conocimiento, seguridad y compliance, entrega y operación"></picture>
 
-Esquema general de una solución con agentes. Cada proyecto incorpora solo las piezas que necesita.
+Esquema general de una solución con agentes, desde el problema de negocio hasta su uso diario. Cada proyecto incorpora solo las piezas que necesita.
 
 ## Código abierto
 
@@ -26,12 +26,11 @@ Metodología y plugin propios para llevar un proyecto desde los requisitos hasta
 
 ## Tecnologías
 
-| Área | Tecnologías y prácticas |
+| Área | Tecnologías |
 |---|---|
 | **IA** | OpenAI, Anthropic, Claude Code, RAG, MCP, n8n |
 | **Desarrollo** | TypeScript, Python, React, Node.js, FastAPI |
 | **Cloud y datos** | Cloudflare, Docker, PostgreSQL, serverless, eventos |
-| **Entrega** | CI/CD, pruebas automatizadas, observabilidad |
 
 ## Contacto
 
