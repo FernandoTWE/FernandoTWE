@@ -1,19 +1,19 @@
-# Fernando Acevedo
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Fernando Acevedo, Forward Deployed Engineer · Agentes de IA, RAG y LLMOps"></picture>
 
-**Forward Deployed Engineer · Agentes de IA, RAG y LLMOps**
+Soluciones de IA de extremo a extremo, desde el análisis del negocio hasta su operación.
 
-Soluciones de IA de extremo a extremo: análisis del negocio, arquitectura, desarrollo, despliegue y operación.
+## Proyecto destacado
 
-### Proyectos
+<a href="https://github.com/nuvaweb/faro-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/faro-dark.svg"><img src="assets/faro-light.svg" width="100%" alt="FARO: gestión de proyectos con agentes para Claude Code"></picture></a>
 
-- **[FARO](https://github.com/nuvaweb/faro-harness)**: gestión de proyectos con agentes para Claude Code, con especificaciones, control de cambios y trazabilidad. Compatible con GitHub y GitLab.
+## Áreas y tecnologías
 
-### Áreas
-
-Análisis funcional · Arquitectura cloud y eventos · Seguridad y compliance · CI/CD y observabilidad
-
-### Stack
-
-TypeScript · Python · React · Node.js · FastAPI · n8n · MCP · Cloudflare · PostgreSQL · Docker
+| Área | Detalle |
+|---|---|
+| **Análisis** | Análisis funcional, requisitos y validación con negocio |
+| **IA** | Agentes, RAG, LLMOps, MCP, n8n |
+| **Desarrollo** | TypeScript, Python, React, Node.js, FastAPI |
+| **Cloud y datos** | Cloudflare, Docker, PostgreSQL, arquitectura orientada a eventos |
+| **Calidad y seguridad** | CI/CD, TDD, observabilidad, seguridad y compliance |
 
 [LinkedIn](https://www.linkedin.com/in/fernando-acevedo/) · [npm](https://www.npmjs.com/package/faro-harness)
